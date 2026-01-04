@@ -26,6 +26,32 @@ ENV/
 docker/.env
 .env.local
 
+# Docker
+docker/
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+# Git
+.git/
+.gitignore
+
+# Test and development
+test_*.py
+*_test.py
+tests/
+.pytest_cache/
+
+# Documentation
+*.md
+docs/
+
+# Notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Data (large files)
+*.pdf
 *.zip
 __MACOSX/
 
@@ -37,4 +63,3 @@ logs/
 .cache/
 *.pyc
 
-.idea/*

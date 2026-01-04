@@ -1,0 +1,26 @@
+docker/.env
+.idea/
+.venv/
+
+.vscode/
+*.swp
+*.swo
+*~
+
+
+*.ipynb
+.ipynb_checkpoints/
+
+*.zip
+__MACOSX/
+
+# Logs
+*.log
+logs/
+
+
+*.pdf
+
+# Cache
+.cache/
+*.pyc
