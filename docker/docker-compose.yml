@@ -1,0 +1,92 @@
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: insurance-qa-api
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+    volumes:
+      - ..:/app
+      - ml_models_data:/app/src/ml_models
+    environment:
+      - WEAVIATE_HOST=weaviate
+      - WEAVIATE_PORT=8080
+      - WEAVIATE_GRPC_PORT=50051
+    depends_on:
+      weaviate:
+        condition: service_healthy
+    restart: on-failure
+    networks:
+      - app-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/api/v1/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  weaviate:
+    image: semitechnologies/weaviate:1.33.0
+    container_name: weaviate
+    ports:
+      - "8080:8080"
+      - "50051:50051"
+    environment:
+      QUERY_DEFAULTS_LIMIT: 25
+      AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED: 'false'
+      PERSISTENCE_DATA_PATH: '/var/lib/weaviate'
+      DEFAULT_VECTORIZER_MODULE: 'text2vec-openai'
+      ENABLE_MODULES: 'text2vec-openai,generative-openai'
+      AUTHENTICATION_APIKEY_ENABLED: "true"
+      AUTHENTICATION_APIKEY_ALLOWED_KEYS: ${WEAVIATE_API_KEY}
+      AUTHENTICATION_APIKEY_DEFAULT_KEY: ${WEAVIATE_API_KEY}
+      AUTHENTICATION_APIKEY_USERS: ${WEAVIATE_USERS}
+      AUTHORIZATION_ENABLE_RBAC: 'true'
+      AUTHORIZATION_RBAC_ROOT_USERS: ${WEAVIATE_USERS}
+      OPENAI_APIKEY: ${OPENAI_API_KEY}
+      # Performance settings
+      GODEBUG: 'madvdontneed=1'
+      # Memory settings - set reasonable limits
+      LIMIT_RESOURCES: 'true'
+      MEMORY_LIMIT: '2gb'
+      # Backup settings
+      ENABLE_BACKUP_FILESYSTEM: 'true'
+      BACKUP_FILESYSTEM_PATH: '/var/lib/weaviate/backups'
+      # Single-node clustering configuration to prevent GRPC node resolution issues
+      CLUSTER_HOSTNAME: 'weaviate'
+      CLUSTER_GOSSIP_BIND_PORT: '7946'
+      CLUSTER_DATA_BIND_PORT: '7947'
+      # Disable clustering for single-node deployment
+      STANDALONE_MODE: 'true'
+    volumes:
+      - weaviate_data:/var/lib/weaviate
+      - weaviate_backups:/var/lib/weaviate/backups
+    restart: on-failure
+    healthcheck:
+      test: [ "CMD-SHELL", "wget -q --spider http://localhost:8080/v1/.well-known/ready" ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 90s
+    networks:
+      - app-network
+    # Add resource limits to prevent memory issues
+    deploy:
+      resources:
+        limits:
+          memory: 700M
+        reservations:
+          memory: 500M
+
+
+volumes:
+  weaviate_data:
+  weaviate_backups:
+  ml_models_data:
+
+networks:
+  app-network:
+    driver: bridge

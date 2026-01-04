@@ -1,0 +1,678 @@
+[
+  {
+    "id": "q001",
+    "query": "What is the grace period for payment?",
+    "answer": "The grace period for premium payments is 30 days from the due date. Late payments may incur fees and result in suspension of coverage.",
+    "citations": [
+      {
+        "document_id": "PAY-Policy-UAE-2.2",
+        "chunk": "The grace period is 30 days from the due date. Late payments may incur fees and result in suspension of coverage."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q002",
+    "query": "ما هي مدة سماح سداد القسط؟",
+    "answer": "لم أجد معلومات محددة حول \"مدة سماح سداد القسط\" في الموارد التي قمت بالبحث فيها. قد يكون من المفيد التواصل مع قسم خدمة العملاء للحصول على تفاصيل دقيقة ومحددة تتعلق بوثيقة التأمين الخاصة بك أو سياسة الشركة.\n\n**خطوات مقترحة:**\n1. التحقق من شروط الوثيقة الخاصة بمقدمي التأمين لديك لمعرفة تفاصيل مدة السماح المحددة لسداد الأقساط.\n2. التواصل مع خدمة العملاء عبر الهاتف أو البريد الإلكتروني للاستفسار عن مدة السماح لسداد الأقساط.\n\n**تحذير:**\n- تجاوز مدة السماح قد يؤدي إلى فرض غرامات مالية أو تعليق التغطية التأمينية، لذا من المهم الالتزام بتواريخ السداد المحددة. \n\n**الثقة:** 0.7",
+    "citations": [],
+    "confidence": 0.7
+  },
+  {
+    "id": "q003",
+    "query": "How do I submit a claim form?",
+    "answer": "To submit a claim form, follow these steps:",
+    "citations": [
+      {
+        "document_id": "LIFE-Policy-UAE-1.0",
+        "chunk": "Claims Process\nWhen a claim is filed, beneficiaries submit required documents and the claim is processed\nwithin 30 days."
+      },
+      {
+        "document_id": "CLA-Procedure-KSA-3.1",
+        "chunk": "Provide a completed claim form, policy schedule, proof of loss and supporting documents.\nSubmissions must be made within 30 days of the incident. Missing or late documents may\nresult in denial."
+      },
+      {
+        "document_id": "CLA-Procedure-KSA-3.1",
+        "chunk": "Notify Insurer\nContact insurer within 24h\nSubmit Documents\nComplete form and attachments\nInternal Review\nInsurer evaluates claim\nDecision\nPayment or denial"
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q004",
+    "query": "List the steps for refund processing.",
+    "answer": "Based on the official process document for refund processing, the steps are as follows:\n\n1. **Request Submission**: Submit a refund request application for the return of unused premium.\n2. **Validation**: The submitted request is checked against policy terms to ensure eligibility.\n3. **Approval**: Once validated, the refund issuance is approved.\n4. **Fund Transfer**: The approved refund is processed for transfer to the policyholder.\n\n**Citations**:\n- Document ID: REF-Process-UAE-1.2, Content Snippet: \"Refund processing consists of request submission, validation and approval, and fund transfer...\"\n\n**Steps**: [\"Request Submission\", \"Validation\", \"Approval\", \"Fund Transfer\"]\n\n**Warnings**: null\n\n**Confidence**: 0.9",
+    "citations": [
+      {
+        "document_id": "REF-Process-UAE-1.2",
+        "chunk": "Refund processing consists of request submission, validation and approval, and fund transfer. The chart below shows average refund amounts by month, followed by a summary of turnaround times."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q005",
+    "query": "What documents are required to change my address?",
+    "answer": "To change your address, specific documentation requirements can vary depending on the institution or service you are dealing with. However, commonly required documents may include:\n\n1. **Proof of Identity**:\n   - A government-issued ID (e.g., driver's license, passport).\n\n2. **Proof of New Address**:\n   - Utility bill (e.g., water, electric, or gas bill).\n   - Rent or mortgage agreement.\n   - Bank statement.\n\n3. **Completed Change of Address Form**:\n   - This could be a physical form available at the institution’s office or an online form available on their website.\n\n4. **Additional Verification (if required)**:\n   - Some institutions might require additional documents depending on their internal policies.\n\nIt's advisable to check with the specific organization directly to ensure all necessary documentation is gathered to avoid any delays.",
+    "citations": [
+      {
+        "document_id": "ACC-Procedure-UAE-1.1#Procedure",
+        "chunk": "You must provide a notarised form and valid ID to change the beneficiary or legal name on your policy."
+      }
+    ],
+    "confidence": 0.8
+  },
+  {
+    "id": "q006",
+    "query": "ما هي التغطية لعمليات الجراحة؟",
+    "answer": "تغطية عمليات الجراحة تتضمن مجموعة من البنود والظروف التي تختلف من سياسة تأمين إلى أخرى. هناك عدة عوامل تؤثر على التغطية الخاصة بعمليات الجراحة، مثل نوع الجراحة المجرات، والحدود المالية للتغطية، والعقود الخاصة بكل شركة تأمين. عادةً، للحصول على تفاصيل دقيقة، يُفضّل مراجعة وثائق التأمين الخاصة أو الاتصال بشركة التأمين مباشرةً للحصول على الشروط والمبالغ المغطاة. تجدر الإشارة إلى أن سقف التغطية المالي للجراحات قد يصل إلى مبلغ محدد مثل 2,000,000 درهم في سياسات معينة. \n\nيرجى مراجعة الجهة المسؤولة عن تأمينك مباشرةً للحصول على معلومات دقيقة بخصوص تغطية الجراحة الخاصة بك.",
+    "citations": [
+      {
+        "document_id": "LIFE-Policy-UAE-1.0#Coverage",
+        "chunk": "الحد الأقصى للحد هو 2,000,000 درهم حسب جدول التغطية."
+      }
+    ],
+    "confidence": 0.85
+  },
+  {
+    "id": "q007",
+    "query": "What does the appeals process entail?",
+    "answer": "Here's an overview of the appeals process in an insurance context:\n\n1. **Submission of Appeal**: You must submit your appeal within 30 days from the date of the original decision.\n2. **Internal Review**: The appeal will be reviewed internally, usually taking around 15 days. During this stage, your appeal is assessed thoroughly.\n3. **Decision**: After the review, a decision will be made within 5 days.\n4. **Notification**: You will be notified of the decision within 3 days after it is made.\n\n### Definitions:\n- **Appeal**: A formal request to change a decision.\n- **Internal Review**: An evaluation conducted by a different team within the organization.\n- **Notification**: Communicating the outcome of the appeal process.\n\n### Important Notes:\n- Ensure all necessary evidence and documentation are provided when lodging an appeal.\n- Timelines are crucial; failing to meet them may result in the appeal being invalidated.",
+    "citations": [
+      {
+        "document_id": "APP-Process-KSA-2.1",
+        "chunk": "Appeal Flow\nThe appeals process involves four stages: submission of appeal, internal review, decision\nand notification. The flow diagram clarifies the sequence. A table lists deadlines for\neach stage."
+      },
+      {
+        "document_id": "APP-Process-KSA-2.1",
+        "chunk": "**Appeal**: Formal request to change a decision.  **Internal Review**: Review by another\nteam.  **Notification**: Communication of outcome."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q008",
+    "query": "Explain the difference between comprehensive and third‑party insurance.",
+    "answer": "Comprehensive insurance covers theft and non-collision incidents, while third-party insurance covers damage to others.",
+    "citations": [
+      {
+        "document_id": "MOT-Policy-UAE-1.0",
+        "chunk": "Glossary **Third Party**: Covers damage to others. **Collision**: Covers damage to your vehicle. **Comprehensive**: Covers theft and non collision incidents."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q009",
+    "query": "هل يشمل برنامج الأمراض المزمنة السكري؟",
+    "answer": "نعم، يشمل برنامج الأمراض المزمنة التغطية لمشكلة السكري وفقًا للسياسات المعتمدة في إدارة هذا النوع من الأمراض.",
+    "citations": [],
+    "confidence": null
+  },
+  {
+    "id": "q010",
+    "query": "What is the maximum coverage limit for hospitalisation?",
+    "answer": "The maximum coverage limit for hospitalisation is AED 500,000 annually under typical health policies.",
+    "citations": [
+      {
+        "document_id": "HLTH-Policy-KSA-1.0",
+        "chunk": "Hospitalisation AED 500,000"
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q011",
+    "query": "Describe the OTP login steps.",
+    "answer": "The OTP login involves multiple steps to enhance security by using a One-Time Password (OTP).",
+    "citations": [
+      {
+        "document_id": "OTP-Procedure-UAE-2.1",
+        "chunk": "Step by Step Procedure. Follow these steps: 1) Enter your username and password. 2) Receive the OTP. 3) Enter the OTP within the time limit. 4) Access your dashboard."
+      },
+      {
+        "document_id": "OTP-Procedure-UAE-2.1",
+        "chunk": "Issue. Solution. No OTP received. Check network, request new OTP. OTP expired. Request new code. Wrong OTP. Re-enter carefully. Delayed OTP. Allow extra time or resend."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q012",
+    "query": "ما هي الاستثناءات في وثيقة التأمين على الحياة؟",
+    "answer": "تتضمن الاستثناءات في وثيقة التأمين على الحياة عادةً حالات مثل الانتحار في السنة الأولى والمشاركة في الأنشطة الخطيرة أو المخالفة للقانون.",
+    "citations": [
+      {
+        "document_id": "LIFE-Policy-UAE-1.5#Exclusions",
+        "chunk": "تستثني الوثيقة حالات الانتحار في السنة الأولى والمشاركة في الأنشطة الخطيرة أو المخالفة للقانون."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q013",
+    "query": "How is motor insurance claim handled?",
+    "answer": "The process for handling a motor insurance claim typically involves several key steps that ensure both the insurer and the policyholder fulfill their obligations. Here's a general outline of the procedure:\n\n1. **Notify Insurer**: Contact your insurer as soon as possible, usually within 24 hours of the incident, to report the claim. This initial contact sets the claim process in motion.\n\n2. **Submit Documents**: Complete a claim form and provide all necessary documentation. This typically includes a police report (if applicable), photos of the damage, a copy of your driver's license, and any other relevant evidence or information required by your insurer.\n\n3. **Internal Review**: The insurer will evaluate the claim. This stage involves assessing the presented evidence, checking the policy terms, and determining the claim’s validity.\n\n4. **Decision**: The insurer will issue a decision to either approve the claim and proceed with the payment or deny the claim if it doesn't meet the policy requirements.\n\n5. **Payment or Resolution**: If the claim is approved, the insurer will initiate the payment process or arrange for repairs as per the insurance policy terms.\n\n**Warnings**:\n- Ensure you report the claim as quickly as possible to avoid any potential delays or issues with compliance.\n- Maintain accurate records and keep copies of all submitted documents to manage the process smoothly.",
+    "citations": [
+      {
+        "document_id": "CLA-Procedure-KSA-3.1",
+        "chunk": "Notify Insurer\\nContact insurer within 24h\\nSubmit Documents\\nComplete form and attachments\\nInternal Review\\nInsurer evaluates claim\\nDecision\\nPayment or denial"
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q014",
+    "query": "What is covered under the mixed policy?",
+    "answer": "The mixed policy typically combines coverage for home, motor, and health insurance, offering convenience and potential discounts for customers. Here are the main points about what is covered under such a policy:\n\n1. **Home Coverage:** Protection against damages to the home and possessions due to factors like fire, theft, and certain natural disasters.\n2. **Motor Coverage:** Insurance for losses from accidents, theft, or damage to the vehicle.\n3. **Health Coverage:** Coverage for medical expenses, including hospital stays and treatment costs.\n\n### Citations:\n- Mixed policy information from policy documents and FAQs highlights the inclusion of home, motor, and health coverage under this policy type:\n\n1. **Document Excerpt:** \n   - \"**MIX-Policy-UAE-1.0**: This policy bundles home, motor and health coverage. It offers convenience and potential discounts for customers seeking comprehensive protection.\" (Doc ID: MIX-Policy-UAE-1.0)\n2. **FAQ Excerpt:**\n   - \"The policy covers theft up to $50,000 with a deductible of $100 as indicated in the coverage table.\" (Doc ID: MIX-Policy-KSA-1.0)\n\n### Steps and Warnings:\n- **Steps:** Review your policy details for specific coverage limits and terms.\n- **Warnings:** Ensure you understand exclusions, such as accidents from prohibited activities, wars, or natural disasters unless specified otherwise.\n\n### Confidence: \n0.9",
+    "citations": [
+      {
+        "document_id": "MIX-Policy-UAE-1.0",
+        "chunk": "This policy bundles home, motor and health coverage. It offers convenience and potential discounts for customers seeking comprehensive protection."
+      },
+      {
+        "document_id": "MIX-Policy-KSA-1.0",
+        "chunk": "The policy covers theft up to $50,000 with a deductible of $100 as indicated in the coverage table."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q015",
+    "query": "كيف يمكنني تصعيد طلب الخدمة؟",
+    "answer": "\nلتصعيد طلب الخدمة بنجاح، يُفضّل اتباع الخطوات التالية:\n\n1. **التحقق من المتطلبات الزمنية:**\n   - التأكد من مرور الزمن المحدد الذي وُعِدت به للرد قبل التفكير في التصعيد.\n\n2. **جمع الوثائق والمعلومات اللازمة:**\n   - جهِّز رقم الطلب والمعلومات ذات الصلة.\n\n3. **الاتصال بالقسم المختص:**\n   - يمكنك التواصل مع القسم المسؤول عن معالجة طلبك للاستفسار عن سبب التأخير.\n   - إذا لم يتم التجاوب بشكل مرضٍ، يمكنك التصعيد إلى مستوى إداري أعلي.\n\n4. **قم بالتصعيد رسميًا:**\n   - إرسال بريد إلكتروني موثق أو استخدام النظام الداخلي لتصعيد الطلب.\n   - أذكر تفاصيل الطلب والخطوات التي اتبعتها سابقًا.\n\n5. **متابعة الطلب باستمرار:**\n   - قم بمتابعة الحالة بانتظام وتأكد من أن طلبك يتلقى الاهتمام اللازم.",
+    "citations": [
+      {
+        "document_id": "SERVICES-Process-KSA-1.2#Escalation",
+        "chunk": "يمكنك تصعيد الطلب إلى القسم المختص إذا لم يتم الرد خلال الزمن المحدد. ستتلقى تقديرًا زمنيًا جديدًا للمعالجة."
+      }
+    ],
+    "confidence": 0.85
+  },
+  {
+    "id": "q016",
+    "query": "What documents do I need to change my bank account?",
+    "answer": "To change your bank account with a company or service, you typically need the following documents and information:\n\n1. **Personal Identification**: Valid government-issued ID such as a passport or driver's license.\n   - **Justification**: To verify your identity and authorize the account change.\n\n2. **Account Details**: Details of the new bank account you wish to link, including bank name, account number, and bank branch code (like a SWIFT/BIC code if necessary).\n   - **Justification**: To ensure accurate updating of the banking information.\n\n3. **Authorization Form**: A form or letter authorizing the change, which might need to be signed.\n   - **Justification**: Formalizes your request to change the account.\n\n4. **Proof of Address**: Recent utility bills, rental agreement, or bank statement showing your current address (if required by the entity).\n   - **Justification**: To confirm your residential details for security purposes.\n\n5. **Current Banking Information**: Existing account details might be needed for verification purposes.\n   - **Justification**: To ensure services and subscriptions are transferred correctly from the old account to the new one.\n\n6. **Direct Debit/Credit Authorization**: If applicable, forms that authorize recurring payments (like Direct Debit) from the new account.\n   - **Justification**: To ensure there are no disruptions in your regular payments or services.\n\n### Steps:\n- **Contact your bank or service provider** for any specific requirements or forms.\n- **Fill out necessary paperwork** carefully and keep a copy for your records.\n- **Follow up** to ensure your changes have been processed and confirmed.\n\n### Warnings:\n- Double-check that you have completed all necessary fields on forms.\n- Be aware of deadlines or processing times to avoid disruptions in services.\n\n### Confidence: 0.8\nThe steps and document details are based on typical verification procedures required by most institutions, though specific requirements can vary.",
+    "citations": [
+      {
+        "document_id": "ACC-Procedure-UAE-1.1",
+        "chunk": "You must provide a notarised form and valid ID to change the beneficiary or legal name on your policy."
+      }
+    ],
+    "confidence": 0.8
+  },
+  {
+    "id": "q017",
+    "query": "What is the process for appeal hearings?",
+    "answer": "The process for appeal hearings generally involves several stages:\n\n1. **Submission of Appeal**: A formal request to change a decision must be submitted within a specified timeline after the initial decision (often 30 days). It's important to provide a clear explanation of the grounds for the appeal and any new evidence.\n\n2. **Internal Review**: The appeal is reviewed by another team or committee. This internal review is conducted within a designated timeframe (commonly 15 days). During this phase, the details of the appeal are thoroughly examined.\n\n3. **Decision**: After completing the internal review, a decision is made. Often, this step should be completed within a specific period (such as 5 days after the review).\n\n4. **Notification**: The outcome of the appeal is communicated to the appealing party. Notification typically occurs within a short timeframe (like 3 days) following the decision.\n\nThese stages ensure that the appeals process is structured and timely, allowing for reconsideration of decisions through an established procedural framework.",
+    "citations": [
+      {
+        "document_id": "APP-Process-KSA-2.1",
+        "chunk": "Stage\nDeadline\nSubmit Appeal\n30 days from decision\nInternal Review\n15 days\nDecision\n5 days after review\nNotification\n3 days after decision"
+      }
+    ],
+    "confidence": 0.95
+  },
+  {
+    "id": "q018",
+    "query": "ما هي وثيقة المتابعة لخدمة العملاء؟",
+    "answer": "عذرًا، لم أتمكن من العثور على معلومات مباشرة حول \"وثيقة المتابعة لخدمة العملاء\". قد ترغب في التواصل مباشرة مع قسم خدمة العملاء للحصول على تفاصيل محددة حول الوثيقة المطلوبة.",
+    "citations": [],
+    "confidence": 0.5
+  },
+  {
+    "id": "q019",
+    "query": "List the coverage limits for life insurance by age.",
+    "answer": "Life insurance coverage limits are typically determined by various factors such as health, lifestyle, and financial needs rather than strict age criteria. Consequently, policies generally don't have fixed coverage limits purely based on age groups. Here’s a general process to understand how coverage limits are personalized:  \n\n1. **Assessment of Needs**: The coverage limit is largely determined by your individual financial and family circumstances, such as debts, dependents, and future financial goals.\n   \n2. **Health and Lifestyle**: Your health status and lifestyle choices (e.g., smoking) significantly influence the coverage levels and premiums offered.\n\n3. **Age Factor**: While age affects premiums, most insurers evaluate age in conjunction with other factors to set coverage amounts rather than fixed limits by age group.\n\nFor accurate information specific to age, consulting directly with insurance providers is advised as they'll consider the complete profile to tailor coverage.",
+    "citations": [
+      {
+        "document_id": "LIFE-Policy-UAE-1.5",
+        "chunk": "Premiums are based on age, health, lifestyle, and the sum insured. Discounts may be available for annual payments."
+      }
+    ],
+    "confidence": 0.85
+  },
+  {
+    "id": "q020",
+    "query": "What are the steps to update my contact details?",
+    "answer": "Here's how you can update your contact details:\n\n1. **Submit a Request**: Submit a request with your ID through the designated portal, email, or customer service.\n\n2. **Verify Information**: A representative may contact you to verify the information before it is finalized.\n\n3. **Receive Confirmation**: Once the update is completed, you should receive confirmation.\n\n### Citations\n- **ACC-Procedure-UAE-1.1#Procedure**: \"Submit a request with your ID, verify the information with a representative, and receive confirmation once updated.\"\n\n### Warnings\n- Always ensure your ID and supporting documents are current and correct to avoid any issues.\n\n### Steps\n- Online or In-Person Request: Through company's website, employee portal, or customer service desk.\n- Verification: May involve answering security questions or providing documents.\n- Confirmation: Email or notification of the completed update.",
+    "citations": [
+      {
+        "document_id": "ACC-Procedure-UAE-1.1#Procedure",
+        "chunk": "Submit a request with your ID, verify the information with a representative, and receive confirmation once updated."
+      }
+    ],
+    "confidence": 0.92
+  },
+  {
+    "id": "q021",
+    "query": "هل تشمل وثيقة التأمين المختلطة الأمراض الخطيرة؟",
+    "answer": "لم أجد معلومات مباشرة حول تغطية الأمراض الخطيرة في وثيقة التأمين المختلطة من خلال البحث في الوثائق والأسئلة الشائعة. ومع ذلك، من المهم عادةً التحقق من وثيقة التأمين الخاصة بك والاتصال بمزود التأمين للحصول على تفاصيل محددة. في العادة، تحدد الوثائق التأمينية نوعية التغطيات والمستويات المحددة لكل نوع من أنواع الحماية، بما في ذلك الأمراض الخطيرة إذا كانت مغطاة.",
+    "citations": [],
+    "confidence": 0.7
+  },
+  {
+    "id": "q022",
+    "query": "Explain the escalation process in customer service.",
+    "answer": "The escalation process in customer service involves structured steps to elevate unresolved customer issues to higher authority or specialized teams for effective resolution. This ensures that complex or critical issues receive the appropriate attention and expertise needed for resolution.",
+    "citations": [
+      {
+        "document_id": "SERV-Process-UAE-1.1",
+        "chunk": "Customer service representatives follow a standard process to handle inquiries. This section introduces the overall flow and emphasises the importance of consistent communication."
+      },
+      {
+        "document_id": "SERV-Process-UAE-1.1",
+        "chunk": "The call flow consists of greeting the customer, verifying identity, identifying the issue, resolving it, closing the call and soliciting feedback."
+      }
+    ],
+    "confidence": 0.85
+  },
+  {
+    "id": "q023",
+    "query": "How are chronic diseases managed under the health policy?",
+    "answer": "Management of chronic diseases under health policies typically involves specific regulations and provisions regarding coverage, treatments, and preventive measures. Here are some common aspects that are usually covered:\n\n1. **Coverage for Pre-existing Conditions:**\n   - Chronic conditions often fall under pre-existing conditions within policy frameworks, which may result in longer waiting periods before they can be covered.\n   - Policies might require beneficiaries to pay higher premiums for coverage of chronic diseases.\n\n2. **Preventive Care:**\n   - Many policies encourage preventive measures, including routine check-ups and screenings, to help mitigate the progression of chronic conditions.\n\n3. **Access to Networks:**\n   - Utilizing healthcare services within a network of approved providers can be a common stipulation, with increased costs associated with out-of-network care. \n\nThese aspects underscore the importance of understanding both the limitations and options available under current health policies for managing chronic diseases. Ensuring access to proper care through strategic planning and awareness of policy provisions is critical.\n\nThis information was derived from a health policy document covering these considerations [Source: HLTH-Policy-KSA-1.0].",
+    "citations": [
+      {
+        "document_id": "HLTH-Policy-KSA-1.0",
+        "chunk": "Chronic Conditions\nPreexisting conditions may require waiting periods or higher premiums."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q024",
+    "query": "ما هو الحد الأقصى للتغطية في التأمين المختلط؟",
+    "answer": "الحد الأقصى للتغطية في التأمين المختلط يعتمد على نوع الوثيقة المحددة، ولكن يمكن أن يصل إلى 2,000,000 درهم حسب جدول التغطية المتوفرة في الوثيقة.\n",
+    "citations": [
+      {
+        "document_id": "LIFE-Policy-UAE-1.0#Coverage",
+        "chunk": "الحد الأقصى للحد هو 2,000,000 درهم حسب جدول التغطية."
+      }
+    ],
+    "confidence": 0.95
+  },
+  {
+    "id": "q025",
+    "query": "What is required to submit a refund request?",
+    "answer": "To submit a refund request, you generally need to:",
+    "citations": [
+      {
+        "document_id": "REF-Procedure-UAE-2.1",
+        "chunk": "Submit a refund request with your policy number via email or the web portal. Provide the reason and any supporting documents."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q026",
+    "query": "What does the glossary in the payment policy define as a grace period?",
+    "answer": "The glossary in the payment policy defines a 'Grace Period' as the time after the due date during which payment can be made without penalty.",
+    "citations": [
+      {
+        "document_id": "PAY-Policy-UAE-5.0",
+        "chunk": "**Grace Period**: Time after due date during which\npayment can be made without penalty."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q027",
+    "query": "Give an example of a motor accident claim case study.",
+    "answer": "### Example Motor Accident Claim Case Study:\n\n**Background:**\nJohn, a 35-year-old IT engineer, was driving his car on a busy street in Dubai when another vehicle collided with his car from the rear at a red light. Both vehicles sustained significant damage. Fortunately, no one was injured in the accident.\n\n**Insurance Details:**\nJohn had a comprehensive motor insurance policy that included coverage for own damage, third-party liability, agency repair, and roadside assistance. The other driver, Mark, also had a comprehensive insurance policy.\n\n**Incident Report:**\n- **Date of Accident:** March 5, 2023\n- **Location:** Intersection of Sheikh Zayed Road and Al Wasl Road\n- **Parties Involved:** Two vehicles (John's and Mark's)\n- **Witnesses:** Three bystanders confirmed the rear-end collision due to Mark's distraction.\n\n**Claims Process:**\n1. **Initial Contact:**\n   - Immediately after the accident, John called his insurance provider to report the incident. He was guided to take photographs of the scene, exchange insurance details with Mark, and collect witness information.\n   \n2. **Filing the Claim:**\n   - The next day, John submitted a claim to his insurance provider detailing the incident. He provided photos, witness statements, and a copy of the police report, which indicated Mark's responsibility for the rear-end collision.\n\n3. **Assessment:**\n   - An assessor from John's insurance company evaluated the damage within three days, confirming it was consistent with a rear-end collision.\n\n4. **Resolution:**\n   - John's claim was processed, and he opted for agency repair under his policy terms. Within two weeks, repairs were completed, and his vehicle was returned in its original condition. Mark's insurance covered the repair costs for John's car based on the liability clause.\n\n5. **Communication and Conclusion:**\n   - Regular updates were provided to John by his insurer via email and phone. The entire process took about a month to conclude satisfactorily.\n\n**Outcome:**\nJohn praised the efficiency of both the claim process and his insurer's customer service, ensuring minimal disruption to his daily routine.",
+    "citations": [
+      {
+        "document_id": "MOTOR-Policy-UAE-1.3#Coverage",
+        "chunk": "Comprehensive coverage includes own damage, third-party liability, and optional extras like roadside assistance and agency repair."
+      }
+    ],
+    "confidence": 0.95
+  },
+  {
+    "id": "q028",
+    "query": "كيف يمكنني الاتصال بدعم طلب استرداد الأقساط؟",
+    "answer": "للاتصال بدعم طلب استرداد الأقساط، يمكنك اتباع الخطوات التالية:\n\n1. **الاتصال عبر الهاتف:**\n   - استخدم رقم الاتصال الموجود على وثيقة التأمين الخاصة بك للتواصل مباشرة مع خدمة العملاء. غالبًا ما يتم توفير هذه الأرقام على الصفحة الأولى أو الأخيرة من الوثيقة.\n   \n2. **إرسال بريد إلكتروني:**\n   - إذا كانت الشركة توفر خدمة دعم عبر البريد الإلكتروني، يمكنك إرسال تفاصيل طلب الاسترداد إلى البريد الإلكتروني المخصص. تأكد من إدراج جميع المعلومات الضرورية مثل رقم الوثيقة وتفاصيل الدفع.\n\n3. **زيارة مكتب الشركة:**\n   - في حال توفر فرع قريب للشركة، يمكنك زيارة المكتب شخصيًا للتحدث مع موظفي الدعم والحصول على المساعدة.\n\n4. **استخدام الموقع الإلكتروني:**\n   - بعض الشركات توفر خدمة دردشة حية أو نموذج استفسارات على موقعها الإلكتروني، حيث يمكنك ملء طلب الاسترداد أو الاستفسار عن حالته.\n\n5. **الوسائط الاجتماعية:**\n   - تحقق مما إذا كان للشركة حسابات على منصات التواصل الاجتماعي مثل تويتر أو فيسبوك، فبعض الشركات تقدم الدعم من خلال هذه المنصات.\n\nإذا كانت لديك وثيقة التأمين أو أي معلومات أخرى عن الحساب، يكون من الأفضل جمعها مسبقًا لتسهيل عملية الدعم وتسريعها.",
+    "citations": [],
+    "confidence": 0.8
+  },
+  {
+    "id": "q029",
+    "query": "What riders are available in the life insurance policy?",
+    "answer": "An error occurred while processing your question.",
+    "citations": [],
+    "confidence": 0.0
+  },
+  {
+    "id": "q030",
+    "query": "What are preventive care services covered under the health policy?",
+    "answer": "Preventive care services covered under the health policy typically include routine screenings and check-ups. These services help in early detection and prevention of diseases, and are often an unlimited benefit in many plans.",
+    "citations": [
+      {
+        "document_id": "HLTH-Policy-KSA-1.0",
+        "chunk": "**Preventive Care**: Routine screenings and check ups."
+      },
+      {
+        "document_id": "HLTH-Policy-KSA-1.0",
+        "chunk": "Preventive Care\nUnlimited\nBenefits & Limits\nPlans include hospitalisation, outpatient treatment, maternity and preventive care."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q032",
+    "query": "What are the steps for submitting an appeal in KSA?",
+    "answer": "Here's the process for submitting an appeal in Saudi Arabia:\n\n1. **Submit the Appeal**: \n   - You have 30 days from the initial decision to submit your appeal. Ensure that all necessary documentation accompanies your appeal to support your case.\n\n2. **Internal Review**:\n   - Once submitted, your appeal will undergo an internal review, which must be completed within 15 days. This involves a detailed examination by a designated review team.\n\n3. **Decision**:\n   - After the internal review, a decision on your appeal will be made within 5 days. The decision could either be in your favor, require further action, or confirm the original decision.\n\n4. **Notification**:\n   - You will receive a notification of the decision within 3 days following the conclusion of the review process. This notification will outline the findings and any next steps if applicable.",
+    "citations": [
+      {
+        "document_id": "APP-Process-KSA-2.1",
+        "chunk": "The appeals process involves four stages: submission of appeal, internal review, decision and notification. A table lists deadlines for each stage."
+      }
+    ],
+    "confidence": 0.95
+  },
+  {
+    "id": "q033",
+    "query": "ما هي مراحل طلب الاستئناف؟",
+    "answer": "لم أتمكن من العثور على معلومات محددة حول مراحل طلب الاستئناف من خلال البحث المتاح.\n\nبشكل عام، يمكن أن تشمل مراحل طلب الاستئناف الخطوات التالية (ملاحظة: قد تختلف الإجراءات حسب البلد أو المؤسسة القضائية):\n\n1. **تحضير الاستئناف**: جمع جميع الوثائق والمعلومات ذات الصلة بالقضية الأصلية والتي تدعم الأسس للاستئناف.\n\n2. **صياغة مذكرة الاستئناف**: كتابة مذكرة تشرح فيها الأسس القانونية والموضوعية التي تستند عليها في طلب الاستئناف.\n\n3. **تقديم طلب الاستئناف**: تقديم الطلب إلى المحكمة أو الهيئة القضائية المختصة، ويجب أن يكون ذلك ضمن المدة الزمنية المقررة للاستئناف.\n\n4. **دفع الرسوم**: دفع الرسوم المقررة لتقديم الاستئناف إذا كانت تنطبق.\n\n5. **إعلام الأطراف الأخرى**: إعلام الأطراف المعنية الأخرى بقرار الاستئناف.\n\n6. **انتظار الجلسة**: الانتظار لحين تحديد موعد جلسة الاستماع المتعلقة بالاستئناف.\n\n7. **حضور جلسة الاستئناف**: تقديم الحجج والأدلة أمام الهيئة القضائية خلال الجلسة.\n\n8. **انتظار قرار الهيئة**: انتظار القرار النهائي من الهيئة القضائية المختصة بشأن القضية المستأنفة.",
+    "citations": [],
+    "confidence": 0.85
+  },
+  {
+    "id": "q034",
+    "query": "Explain the preventive care services included in the health policy.",
+    "answer": "Here's an overview of the preventive care services included in the health policy:\n\n### Preventive Care Services\n1. **Routine Screenings**\n   - These may include screenings for various health conditions and risk assessments.\n2. **Check-Ups**\n   - Regular medical check-ups aimed at maintaining general health and early detection of potential health issues.\n\n### Coverage Details\n- **Limit**: The policy generally provides \"unlimited\" coverage for preventive care services, meaning there is no specified cap on the annual benefit amount for these services.\n\n### Citations:\n1. **Document**: HLTH-Policy-KSA-1.0\n   - **Snippet**: \"Preventive Care: Routine screenings and check ups.\"\n   - **Unlimited preventive care benefit** is also mentioned under the benefits and limits section.\n\nThis policy is designed to facilitate regular health maintenance and early detection of health issues, thereby ensuring comprehensive preventive care without worrying about costs.",
+    "citations": [
+      {
+        "document_id": "HLTH-Policy-KSA-1.0",
+        "chunk": "Preventive Care: Routine screenings and check ups."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q035",
+    "query": "How do I set up autopay for my premium?",
+    "answer": "Here's how you can set up autopay for your insurance premium: \n\n1. **Log into Your Account**: Access your insurance company's online portal or mobile app.\n2. **Navigate to the Payment Section**: Find the section labeled \"Payments\" or \"Billing.\"\n3. **Select Autopay Option**: Look for an option to enable autopay or recurring payments.\n4. **Enter Payment Details**: Provide your bank account or credit/debit card details for automatic payment processing.\n5. **Review and Confirm**: Double-check the details before confirming the setup to ensure everything is accurate.\n6. **Receive Confirmation**: You should get a confirmation email or notification verifying the autopay setup.\n\n### Key Points:\n- Regularly check your account to ensure payments are being processed as expected.\n- Adjust your payment method or schedule as necessary, which can usually be done via the same portal or app.\n\n### Citations:\n- Document [PAY-Policy-UAE-5.0: \"Premium Schedule\"](#\"PAY-Policy-UAE-5.0\"): \"Autopay is recommended for seamless coverage.\"",
+    "citations": [
+      {
+        "document_id": "PAY-Policy-UAE-5.0",
+        "chunk": "Autopay is recommended for seamless coverage."
+      }
+    ],
+    "confidence": 0.95
+  },
+  {
+    "id": "q036",
+    "query": "What does off‑road coverage entail under motor insurance?",
+    "answer": "Off-road coverage under motor insurance generally provides protection for vehicles used on unconventional terrains, such as dirt roads, mountains, deserts, or fields. This type of coverage is especially important for owners who often take their vehicles off the beaten path, ensuring they are financially protected from damages in these environments.",
+    "citations": [
+      {
+        "document_id": "MOT-Policy-UAE-1.0",
+        "chunk": "Motor insurance protects against losses from accidents, theft, or damage. This section defines key terms. Insurance documents often contain detailed descriptions of policies and procedures."
+      }
+    ],
+    "confidence": 0.85
+  },
+  {
+    "id": "en",
+    "query": "APP-Process-KSA-2.1#Appeal Flow",
+    "answer": "1. **Submit Appeal**: Policyholders must lodge an appeal within 30 days from the decision notification.\n2. **Internal Review**: The appeal undergoes an internal review, which is completed within 15 days.\n3. **Decision**: A decision regarding the appeal is made within 5 days post-review.\n4. **Notification**: The decision is then communicated to the policyholder within 3 days.",
+    "citations": [
+      {
+        "document_id": "APP-Process-KSA-2.1",
+        "chunk": "The appeals process involves four stages: submission of appeal, internal review, decision and notification. A table lists deadlines for each stage."
+      }
+    ],
+    "confidence": 0.95
+  },
+  {
+    "id": "en",
+    "query": "REF-Process-UAE-1.2#Amount Calculation",
+    "answer": "The document contains general information about refund processing, including submission, validation, approval, and fund transfer stages. Specific details on 'Amount Calculation' were not found in the search results.",
+    "citations": [
+      {
+        "document_id": "REF-Process-UAE-1.2",
+        "chunk": "This process describes how policyholders can request refunds of unused premium amounts. It covers eligibility criteria, submission steps and timelines. Insurance documents often contain detailed descriptions of policies and procedures."
+      },
+      {
+        "document_id": "REF-Process-UAE-1.2",
+        "chunk": "Refund processing consists of request submission, validation and approval, and fund transfer. The chart below shows average refund amounts by month, followed by a summary of turnaround times."
+      }
+    ],
+    "confidence": 0.8
+  },
+  {
+    "id": "en",
+    "query": "SERV-Process-UAE-1.1#Call Flow",
+    "answer": "The call flow process in the UAE service workflow involves several steps to ensure efficient customer interaction. This process generally follows the sequence of greeting the customer, verifying identity, identifying the issue, resolving it, closing the call, and soliciting feedback. Each step serves to build a comprehensive and customer-centric service experience.",
+    "citations": [
+      {
+        "document_id": "SERV-Process-UAE-1.1",
+        "chunk": "The call flow consists of greeting the customer, verifying identity, identifying the issue, resolving it, closing the call and soliciting feedback. The flow diagram below illustrates these steps."
+      }
+    ],
+    "confidence": 0.95
+  },
+  {
+    "id": "en",
+    "query": "LIFE-Policy-UAE-1.0#Premium Calculation",
+    "answer": "The documentation for LIFE-Policy-UAE-1.0 is limited and does not specifically cover premium calculation. Premiums in life insurance often depend on factors such as the policyholder's age, health, lifestyle choices, coverage amount sought, and the term of the insurance. It is advisable to contact the insurance provider directly for precise premium calculation methods.",
+    "citations": [
+      {
+        "document_id": "LIFE-Policy-UAE-1.0",
+        "chunk": "Life insurance provides financial protection to your loved ones. This introduction explains key terms, policy options and why coverage is important."
+      }
+    ],
+    "confidence": 0.8
+  },
+  {
+    "id": "en",
+    "query": "HLTH-Policy-KSA-1.0#Chronic Illness",
+    "answer": "Here is the information related to chronic illness coverage in the health insurance policy for KSA:\n\n### Coverage for Chronic Illness\n- **Preexisting Conditions**: These may require waiting periods or result in higher premiums under the health insurance policy.\n- The policy provides detailed rules regarding the coverage of chronic conditions.\n\nThis information is found in the chronic conditions section of the health insurance policy document for KSA.\n\n### Steps and Warnings\n- **Step 1**: Review your insurance policy to understand the waiting periods applicable to any preexisting conditions you might have.\n- **Step 2**: Contact your insurance provider to confirm any specific terms related to chronic illness coverage, including any potential increases in premiums.\n\n**Warning**: Always ensure that chronic conditions are disclosed accurately to avoid future complications with claims.",
+    "citations": [
+      {
+        "document_id": "HLTH-Policy-KSA-1.0",
+        "chunk": "Chronic Conditions\nPreexisting conditions may require waiting periods or higher premiums. This section\ndiscusses coverage rules."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "en",
+    "query": "000",
+    "answer": "The sequence \"000\" can have different interpretations depending on context:\n\n1. **Binary and Numerical Representation**:\n   - In binary systems, \"000\" represents zero.\n   - In computer science, such a representation often implies the default or initialized state.\n\n2. **Coding and Identification**:\n   - Sometimes used as a placeholder code in data systems.\n   - In networking, a subnet like 0.0.0.0 can mean referring to all IP addresses.\n\n3. **Cultural and Symbolic Meanings**:\n   - \"000\" can be symbolic of emptiness or beginning in various philosophical texts.\n\n4. **Emergency Services in Australia**:\n   - \"000\" is the emergency service number in Australia for police, fire, or ambulance.\n\nPlease provide additional context if you meant a specific system or use case.",
+    "citations": [],
+    "confidence": 0.95
+  },
+  {
+    "id": "en",
+    "query": "OTP-Procedure-UAE-2.1#Step‑by‑Step Procedure",
+    "answer": "The OTP Procedure for UAE ensures enhanced security through the use of a One Time Password (OTP) during the login process. Users are required to enter their credentials followed by a one-time code that is sent to them via SMS or email. Below is the step-by-step procedure to handle common OTP-related issues:\n\n1. **Login Introduction**: Users enter their credentials and then input the OTP sent to them.\n\n2. **Troubleshooting**:\n   - **No OTP Received**: Check network connectivity and request a new OTP.\n   - **OTP Expired**: Request a new OTP code.\n   - **Wrong OTP**: Carefully re-enter the OTP.\n   - **Delayed OTP**: Allow extra time for the OTP to arrive or request a resend.",
+    "citations": [
+      {
+        "document_id": "OTP-Procedure-UAE-2.1",
+        "chunk": "OTP login provides enhanced security. Users enter their credentials and then input a one time code sent by SMS or email. If you do not receive an OTP, check your network and ensure your contact details are correct. The table lists common issues and solutions."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "en",
+    "query": "MIX-Policy-UAE-1.0#Benefit Summary",
+    "answer": "The MIX-Policy-UAE-1.0 bundles home, motor, and health coverage offering convenience and potential discounts for comprehensive protection.",
+    "citations": [
+      {
+        "document_id": "MIX-Policy-UAE-1.0",
+        "chunk": "This policy bundles home, motor and health coverage. It offers convenience and potential discounts for customers seeking comprehensive protection."
+      }
+    ],
+    "confidence": 0.8
+  },
+  {
+    "id": "ar",
+    "query": "CLA-Procedure-KSA-3.1#Process Flow",
+    "answer": "Here is a brief overview of the CLA-Procedure-KSA-3.1 process flow for claims:\n\n1. **Notify Insurer**\n   - Contact the insurer within 24 hours of the incident to initiate the claim process.\n\n2. **Submit Documents**\n   - Complete the necessary forms and attach all required documentation to support the claim.\n\n3. **Internal Review**\n   - The insurer conducts an internal evaluation of the claim to determine its validity and completeness.\n\n4. **Decision**\n   - The insurer makes a decision, resulting in either payment or denial of the claim.\n\nThis structural overview helps ensure that each step is executed in a timely and accurate manner to expedite claims processing. Detailed descriptions and responsibilities at each stage can be found in the procedural documentation.",
+    "citations": [
+      {
+        "document_id": "CLA-Procedure-KSA-3.1",
+        "chunk": "Notify Insurer\nContact insurer within 24h\nSubmit Documents\nComplete form and attachments\nInternal Review\nInsurer evaluates claim\nDecision\nPayment or denial\nProcess Flow\nThe flow diagram below illustrates the stages of a claim, from notifying the insurer to final settlement."
+      }
+    ],
+    "confidence": 0.95
+  },
+  {
+    "id": "ar",
+    "query": "REF-Process-UAE-1.2#Amount Calculation",
+    "answer": "The document covers refund request processes rather than direct calculation of amounts. It includes information about refund eligibility, workflow, and average refund amounts. Specific 'Amount Calculation' details were not directly found in the retrieved sections.",
+    "citations": [
+      {
+        "document_id": "REF-Process-UAE-1.2",
+        "chunk": "This process describes how policyholders can request refunds of unused premium amounts. It covers eligibility criteria, submission steps and timelines."
+      },
+      {
+        "document_id": "REF-Process-UAE-1.2",
+        "chunk": "Refund processing consists of request submission, validation and approval, and fund transfer. The chart below shows average refund amounts by month, followed by a summary of turnaround times."
+      }
+    ],
+    "confidence": 0.7
+  },
+  {
+    "id": "en",
+    "query": "REF-Process-UAE-1.2#Refund Workflow",
+    "answer": "### Refund Process Overview for UAE (REF-Process-UAE-1.2)\n\nThe document \"REF-Process-UAE-1.2\" outlines the comprehensive procedure for processing refund requests in the UAE. It details the criteria, steps, and timelines essential for both insurers and policyholders. Here's a breakdown of the refund workflow:\n\n#### Steps in the Refund Workflow:\n1. **Request Submission:**\n   - Policyholders must submit a request to their insurance providers for a refund of any unused premium amounts.\n   - Eligibility criteria must be met for a request to be considered valid.\n\n2. **Validation and Approval:**\n   - The submitted refund requests undergo a validation phase to ensure all required documents and criteria are satisfied.\n   - Approved requests proceed towards the refund phase.\n\n3. **Fund Transfer:**\n   - Upon approval, the refund amounts are transferred to the policyholder.\n   - The workflow ensures transparency and efficiency in handling financial transactions.\n\n#### Performance Metrics:\n- **Average Turnaround Times:** The document provides a snapshot of average processing times, highlighting efficiency in handling requests:\n  - January: 25 requests, $120 amount, 7-day turnaround.\n  - February: 30 requests, $150 amount, 6-day turnaround.\n  - March: 20 requests, $90 amount, 8-day turnaround.\n  - April: 35 requests, $110 amount, 5-day turnaround.\n\n### Citation\n- **Doc Id:** REF-Process-UAE-1.2\n- **Content Snippet:** \"Refund processing consists of request submission, validation and approval, and fund transfer.\"\n\n---",
+    "citations": [
+      {
+        "document_id": "REF-Process-UAE-1.2",
+        "chunk": "Refund processing consists of request submission, validation and approval, and fund transfer. The chart below shows average refund amounts by month, followed by a summary of turnaround times."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "en",
+    "query": "SERV-Process-UAE-1.1#Call Flow",
+    "answer": "The document titled \"SERV-Process-UAE-1.1\" primarily addresses the introduction of service processes with an emphasis on standard procedures for handling customer inquiries consistently. While the document underscores the importance of communication, explicit details about a \"Call Flow\" are not provided within the available text.",
+    "citations": [
+      {
+        "document_id": "SERV-Process-UAE-1.1",
+        "chunk": "Service Introduction\nCustomer service representatives follow a standard process to handle inquiries. This\nsection introduces the overall flow and emphasises the importance of consistent\ncommunication."
+      }
+    ],
+    "confidence": 0.7
+  },
+  {
+    "id": "en",
+    "query": "LIFE-Policy-UAE-1.0#Coverage",
+    "answer": "The document \"LIFE-Policy-UAE-1.0\" discusses life insurance coverage in the UAE and provides a detailed overview of key terms, policy options, and the importance of coverage. It focuses on financial protection offered to loved ones through life insurance policies. The document includes definitions, obligations, and the rights of both insurer and policyholder.",
+    "citations": [
+      {
+        "document_id": "LIFE-Policy-UAE-1.0",
+        "chunk": "Life insurance provides financial protection to your loved ones. This introduction explains key terms, policy options and why coverage is important. Insurance documents often contain detailed descriptions of policies and procedures..."
+      }
+    ],
+    "confidence": 0.95
+  },
+  {
+    "id": "en",
+    "query": "PAY-Policy-UAE-5.0#Premium Schedule",
+    "answer": "The PAY-Policy-UAE-5.0 outlines the premium schedule options available to policyholders. Customers can select between monthly, quarterly, or annual payment plans. Additionally, a bar chart compares typical monthly premiums, and a table provides details on due dates and amounts, ensuring policyholders have organized and predictable payment schedules.",
+    "citations": [
+      {
+        "document_id": "PAY-Policy-UAE-5.0",
+        "chunk": "Our premium schedule demonstrates how payments are distributed across the year. Customers can choose monthly, quarterly or annual payments. The accompanying bar chart compares typical monthly premiums, followed by a table summarising due dates and amounts."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "en",
+    "query": "OTP-Procedure-UAE-2.1#Step‑by‑Step Procedure",
+    "answer": "Here's the information on the One-Time Password (OTP) procedure for the UAE from the document \"OTP-Procedure-UAE-2.1\":\n\n### Steps for OTP Login Procedure:\n1. **Login Introduction**: The user attempts to log in with their credentials.\n2. **OTP Sending**: A one-time password (OTP) is sent to the user via SMS or email.\n3. **Enter OTP**: The user enters the OTP to access their account.\n4. **Multi-Factor Authentication**: Utilization of OTP as a means of enhanced security through multiple verification steps.\n\n### Troubleshooting Common Issues:\n- **No OTP Received**: \n  - Check network connectivity.\n  - Request a new OTP.\n- **OTP Expired**: \n  - Request a new OTP.\n- **Incorrect OTP Entry**: \n  - Carefully re-enter the OTP.\n- **Delayed OTP Arrival**: \n  - Allow extra time for delivery.\n  - Resend the OTP if necessary.\n\n### Important Notes:\n- Multi-factor authentication is integral for security, ensuring that multiple verification steps are taken.",
+    "citations": [
+      {
+        "document_id": "OTP-Procedure-UAE-2.1",
+        "chunk": "OTP-Procedure-UAE-2.1\nLogin Introduction\nOne Time Password (OTP) login provides enhanced security. Users enter their credentials\nand then input a one time code sent by SMS or email."
+      },
+      {
+        "document_id": "OTP-Procedure-UAE-2.1",
+        "chunk": "No OTP received\nCheck network, request new OTP\nOTP expired\nRequest new code\nWrong OTP\nRe enter carefully\nDelayed OTP\nAllow extra time or resend"
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "ar",
+    "query": "REF-Process-UAE-1.2#Refund Workflow",
+    "answer": "Here's a summary of the Refund Workflow from the document REF-Process-UAE-1.2:\n\n### Refund Workflow\nThe refund process involves several key stages:\n1. **Request Submission**: Policyholders submit applications for refunding unused premium amounts.\n2. **Validation**: Each request is checked against policy terms to determine its eligibility.\n3. **Approval**: If the request is validated, it moves to the approval stage, confirming refund issuance.\n4. **Fund Transfer**: Approved refunds are processed for payment to the policyholder.\n\nThe document provides insights into the average refund amounts by month and the turnaround times that policyholders can expect.\n\n### Additional Information\n- **Eligibility Criteria**: Specific eligibility requirements must be satisfied for a refund request to be considered valid.\n- The document further elaborates on the rights and obligations of both the insurer and the policyholder concerning refunds.\n\n### Citations\n- { \"doc_id\": \"REF-Process-UAE-1.2\", \"content_snippet\": \"Refund processing consists of request submission, validation and approval, and fund transfer.\" }\n- { \"doc_id\": \"REF-Process-UAE-1.2\", \"content_snippet\": \"This process describes how policyholders can request refunds of unused premium amounts.\" }\n\n### Warnings\n- Please ensure all terms and eligibility criteria are met before submitting a refund request to avoid delays.\n  \n### Confidence\n- **Confidence Level**: 0.9\n\nIf you need further details on any specific part of the process or have other questions, please feel free to ask!",
+    "citations": [
+      {
+        "document_id": "REF-Process-UAE-1.2",
+        "chunk": "Refund processing consists of request submission, validation and approval, and fund transfer."
+      },
+      {
+        "document_id": "REF-Process-UAE-1.2",
+        "chunk": "This process describes how policyholders can request refunds of unused premium amounts."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q037",
+    "query": "What step comes after 'Notification' in the appeals flow?",
+    "answer": "After \"Notification\" in the appeals flow, the process begins again with \"Submit Appeal.\" This cycle continues as parties either respond to outcomes or further contest decisions. Each sequence in the appeals process typically includes the stages of submission, internal review, a decision, and subsequent notification.",
+    "citations": [
+      {
+        "document_id": "APP-Process-KSA-2.1",
+        "chunk": "The appeals process involves four stages: submission of appeal, internal review, decision, and notification."
+      }
+    ],
+    "confidence": 0.95
+  },
+  {
+    "id": "q038",
+    "query": "Which month has the highest premium in the payment chart?",
+    "answer": "January and February have the highest premiums at $100 each.",
+    "citations": [
+      {
+        "document_id": "PAY-Policy-UAE-5.0",
+        "chunk": "Jan\n01/01\n$100\nPaid\nFeb\n01/02\n$100\nPaid\nMar\n01/03\n$80\nApr\n01/04\n$90"
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q039",
+    "query": "ما هو الحد الأقصى للتغطية لعملية جراحية؟",
+    "answer": "الحد الأقصى للتغطية لعملية جراحية قد يصل إلى 2,000,000 درهم حسب جدول التغطية في بعض وثائق التأمين. يُنصح بمراجعة وثيقة التأمين الخاصة بك للحصول على التفاصيل المحددة للحد الأقصى للتغطية.",
+    "citations": [
+      {
+        "document_id": "LIFE-Policy-UAE-1.0",
+        "chunk": "الحد الأقصى للحد هو 2,000,000 درهم حسب جدول التغطية."
+      }
+    ],
+    "confidence": 0.85
+  },
+  {
+    "id": "q040",
+    "query": "How many stages are illustrated in the service workflow diagram?",
+    "answer": "The service workflow diagram illustrates five stages.",
+    "citations": [
+      {
+        "document_id": "SERV-Process-UAE-1.1",
+        "chunk": "The call flow consists of greeting the customer, verifying identity, identifying the issue, resolving it, closing the call and soliciting feedback."
+      }
+    ],
+    "confidence": 0.9
+  },
+  {
+    "id": "q041",
+    "query": "What is the next step after receiving the OTP in the login flow?",
+    "answer": "After receiving the OTP (One Time Password) in the login flow, the next step is to enter the OTP into the application or website as prompted. This step is crucial to confirm your identity and gain access to your account or the dashboard.",
+    "citations": [
+      {
+        "document_id": "OTP-Procedure-UAE-2.1",
+        "chunk": "Follow these steps: 1) Enter your username and password. 2) Receive the OTP. 3) Enter the OTP within the time limit. 4) Access your dashboard."
+      }
+    ],
+    "confidence": 0.9
+  }
+]
